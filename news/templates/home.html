@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Global News</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body class="bg-[#0f0f0f] text-white">
+
+<!-- NAVBAR -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-[#111111] border-b border-gray-800 px-6 py-4 flex items-center justify-between">
+
+  <div class="flex items-center gap-4">
+    <i class="fa-solid fa-newspaper text-2xl text-red-500"></i>
+    <h1 class="text-2xl font-bold">GlobalNews</h1>
+  </div>
+
+  <div class="hidden md:flex items-center gap-6">
+    <a href="#" class="hover:text-red-400 duration-300">Home</a>
+    <a href="#" class="hover:text-red-400 duration-300">Trending</a>
+    <a href="#" class="hover:text-red-400 duration-300">Politics</a>
+    <a href="#" class="hover:text-red-400 duration-300">Technology</a>
+    <a href="#" class="hover:text-red-400 duration-300">Sports</a>
+  </div>
+
+  <div class="flex items-center gap-4">
+    <i class="fa-solid fa-bell text-xl cursor-pointer"></i>
+    <i class="fa-solid fa-user text-xl cursor-pointer"></i>
+  </div>
+
+</nav>
+
+<!-- MAIN -->
+<div class="flex pt-20">
+
+  <!-- SIDEBAR -->
+  <aside class="hidden lg:flex flex-col w-[260px] h-screen fixed left-0 top-0 pt-24 bg-[#121212] border-r border-gray-800 p-5 gap-3">
+
+    <a href="#" class="flex items-center gap-4 hover:bg-gray-800 p-3 rounded-xl duration-300">
+      <i class="fa-solid fa-house"></i>
+      <span>Main Page</span>
+    </a>
+
+    <a href="#" class="flex items-center gap-4 hover:bg-gray-800 p-3 rounded-xl duration-300">
+      <i class="fa-solid fa-fire"></i>
+      <span>Trending</span>
+    </a>
+
+    <a href="#" class="flex items-center gap-4 hover:bg-gray-800 p-3 rounded-xl duration-300">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <span>Cart</span>
+    </a>
+
+    <a href="{% url 'shop' %}" class="flex items-center gap-4 hover:bg-gray-800 p-3 rounded-xl duration-300">
+      <i class="fa-solid fa-shop"></i>
+      <span>Shop</span>
+    </a>
+
+    <a href="#" class="flex items-center gap-4 hover:bg-gray-800 p-3 rounded-xl duration-300">
+      <i class="fa-solid fa-bookmark"></i>
+      <span>Saved News</span>
+    </a>
+
+    <a href="#" class="flex items-center gap-4 hover:bg-gray-800 p-3 rounded-xl duration-300">
+      <i class="fa-solid fa-gear"></i>
+      <span>Settings</span>
+    </a>
+
+    <hr class="border-gray-700 my-3">
+
+    <h2 class="text-gray-400 uppercase text-sm">Categories</h2>
+
+    <a href="#" class="hover:text-red-400">Technology</a>
+    <a href="#" class="hover:text-red-400">Sports</a>
+    <a href="#" class="hover:text-red-400">Politics</a>
+    <a href="#" class="hover:text-red-400">World</a>
+    <a href="#" class="hover:text-red-400">Business</a>
+
+  </aside>
+
+  <!-- CONTENT -->
+  <main class="w-full lg:ml-[260px] p-6">
+
+    <!-- HERO -->
+    <section class="relative rounded-3xl overflow-hidden mb-10">
+
+      <img
+      src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?q=80&w=1200"
+      class="w-full h-[400px] object-cover"/>
+
+      <div class="absolute inset-0 bg-black/60 flex flex-col justify-center px-10">
+
+        <span class="bg-red-500 w-fit px-4 py-1 rounded-full text-sm mb-4">
+          Breaking News
+        </span>
+
+        <h1 class="text-5xl font-bold max-w-3xl leading-tight">
+          The Future of Artificial Intelligence is Changing the World
+        </h1>
+
+        <p class="text-gray-300 mt-4 max-w-2xl">
+          Discover the latest updates in technology, politics, sports and world news with our modern news platform.
+        </p>
+
+        <button class="mt-6 bg-red-500 hover:bg-red-600 duration-300 px-6 py-3 rounded-xl w-fit">
+          Read Full News
+        </button>
+
+      </div>
+
+    </section>
+
+    <!-- TITLE -->
+    <div class="flex items-center justify-between mb-6">
+      <h2 class="text-3xl font-bold">Latest News</h2>
+
+      <button class="bg-gray-800 px-5 py-2 rounded-xl hover:bg-gray-700">
+        View All
+      </button>
+    </div>
+
+    <!-- NEWS GRID -->
+    <section class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+
+      <!-- CARD 1 -->
+      <div class="bg-[#181818] rounded-3xl overflow-hidden hover:scale-105 duration-300 shadow-lg">
+
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200"
+        class="w-full h-56 object-cover">
+
+        <div class="p-5">
+
+          <span class="text-red-400 text-sm">Technology</span>
+
+          <h3 class="text-2xl font-bold mt-2">
+            New AI Robots Are Taking Over Factories
+          </h3>
+
+          <p class="text-gray-400 mt-3">
+            Scientists revealed powerful AI robots capable of replacing human labor.
+          </p>
+
+          <button class="mt-5 bg-red-500 px-5 py-2 rounded-xl hover:bg-red-600">
+            Read More
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="bg-[#181818] rounded-3xl overflow-hidden hover:scale-105 duration-300 shadow-lg">
+
+        <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=1200"
+        class="w-full h-56 object-cover">
+
+        <div class="p-5">
+
+          <span class="text-blue-400 text-sm">Sports</span>
+
+          <h3 class="text-2xl font-bold mt-2">
+            Football Championship Final Ends Dramatically
+          </h3>
+
+          <p class="text-gray-400 mt-3">
+            Fans celebrated after an unforgettable match ended with penalties.
+          </p>
+
+          <button class="mt-5 bg-red-500 px-5 py-2 rounded-xl hover:bg-red-600">
+            Read More
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="bg-[#181818] rounded-3xl overflow-hidden hover:scale-105 duration-300 shadow-lg">
+
+        <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?q=80&w=1200"
+        class="w-full h-56 object-cover">
+
+        <div class="p-5">
+
+          <span class="text-green-400 text-sm">Business</span>
+
+          <h3 class="text-2xl font-bold mt-2">
+            Global Markets Rise After Economic Recovery
+          </h3>
+
+          <p class="text-gray-400 mt-3">
+            Investors are optimistic as stock markets continue to grow worldwide.
+          </p>
+
+          <button class="mt-5 bg-red-500 px-5 py-2 rounded-xl hover:bg-red-600">
+            Read More
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="bg-[#181818] rounded-3xl overflow-hidden hover:scale-105 duration-300 shadow-lg">
+
+        <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1200"
+        class="w-full h-56 object-cover">
+
+        <div class="p-5">
+
+          <span class="text-yellow-400 text-sm">Politics</span>
+
+          <h3 class="text-2xl font-bold mt-2">
+            World Leaders Meet for Climate Summit
+          </h3>
+
+          <p class="text-gray-400 mt-3">
+            Countries discussed global warming and future environmental projects.
+          </p>
+
+          <button class="mt-5 bg-red-500 px-5 py-2 rounded-xl hover:bg-red-600">
+            Read More
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 5 -->
+      <div class="bg-[#181818] rounded-3xl overflow-hidden hover:scale-105 duration-300 shadow-lg">
+
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200"
+        class="w-full h-56 object-cover">
+
+        <div class="p-5">
+
+          <span class="text-pink-400 text-sm">Travel</span>
+
+          <h3 class="text-2xl font-bold mt-2">
+            Beautiful Places Tourists Must Visit This Year
+          </h3>
+
+          <p class="text-gray-400 mt-3">
+            Explore the best destinations around the world with amazing landscapes.
+          </p>
+
+          <button class="mt-5 bg-red-500 px-5 py-2 rounded-xl hover:bg-red-600">
+            Read More
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 6 -->
+      <div class="bg-[#181818] rounded-3xl overflow-hidden hover:scale-105 duration-300 shadow-lg">
+
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200"
+        class="w-full h-56 object-cover">
+
+        <div class="p-5">
+
+          <span class="text-purple-400 text-sm">Science</span>
+
+          <h3 class="text-2xl font-bold mt-2">
+            NASA Announces New Mission to Mars
+          </h3>
+
+          <p class="text-gray-400 mt-3">
+            The next generation spacecraft will explore Mars in the coming years.
+          </p>
+
+          <button class="mt-5 bg-red-500 px-5 py-2 rounded-xl hover:bg-red-600">
+            Read More
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- COPY THESE CARDS TO MAKE 20+ -->
+      <!-- You can duplicate cards and change text/images -->
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="mt-20 border-t border-gray-800 pt-10">
+
+      <div class="grid md:grid-cols-4 gap-10">
+
+        <div>
+          <h2 class="text-2xl font-bold mb-4">GlobalNews</h2>
+          <p class="text-gray-400">
+            Modern news platform with latest global updates.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="font-bold text-lg mb-4">Links</h3>
+
+          <div class="flex flex-col gap-2 text-gray-400">
+            <a href="#">Home</a>
+            <a href="#">Trending</a>
+            <a href="#">Technology</a>
+            <a href="#">Sports</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="font-bold text-lg mb-4">Company</h3>
+
+          <div class="flex flex-col gap-2 text-gray-400">
+            <a href="#">About</a>
+            <a href="#">Privacy</a>
+            <a href="#">Contact</a>
+            <a href="#">Terms</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="font-bold text-lg mb-4">Social Media</h3>
+
+          <div class="flex gap-4 text-2xl">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-youtube"></i>
+            <i class="fa-brands fa-twitter"></i>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center text-gray-500 mt-10 pb-5">
+        © 2026 GlobalNews. All rights reserved.
+      </div>
+
+    </footer>
+
+  </main>
+
+</div>
+
+</body>
+</html>
